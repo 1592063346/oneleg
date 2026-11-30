@@ -26,7 +26,8 @@ export interface Partition {
 
 /**
  * 按数量从多到少分层统计：逐个"数量档位"尝试加入，
- * 若加入某档位后累计已 > 总数的 75%，则该档位及之后全部归入 others。
+ * 若档内单个卡组的占比低于 MIN_SLICE_PCT，或加入该档位后累计已 > 总数的 75%，
+ * 则该档位及之后全部归入 others。
  * 若这样会导致无法展示任何具体卡组，则不做 others 划分（全部展示）。
  */
 export function partitionDecks(decks: DeckCount[]): Partition {
@@ -47,7 +48,8 @@ export function partitionDecks(decks: DeckCount[]): Partition {
   let cutAt = tiers.length; // 从该档位起归入 others
   for (let t = 0; t < tiers.length; t++) {
     const tierSum = tiers[t].reduce((s, d) => s + d.num, 0);
-    if (tierSum / total < MIN_SLICE_PCT || acc + tierSum > threshold) {
+    // 同档数量相同，取首个卡组判断单块占比即可
+    if (tiers[t][0].num / total < MIN_SLICE_PCT || acc + tierSum > threshold) {
       cutAt = t;
       break;
     }

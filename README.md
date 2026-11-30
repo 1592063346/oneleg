@@ -23,7 +23,7 @@ npm run serve
   "date": "2026/08/10", // 按实际情况写，标题也是
   "title": "2026/08/10 万籁阁积分赛",
   "type": "积分赛", // "积分赛" | "娱乐赛" | "王中王邀请赛" | "特殊规则赛"
-  "desc": "一次普普通通的积分赛。", // 比赛描述，可选项
+  "desc": "一次普普通通的积分赛。", // 比赛描述，可选项，可含 HTML
   "env": "ocg", // 比赛环境，可选项，"ocg" | "sc" | "tcg"（默认 "ocg"）
   "1st": {"id": "选手名", "deck": "卡组名", "deck_file": true},
   // 冠军是必填项，亚军和四强是可选项
@@ -44,7 +44,8 @@ npm run serve
     // {"name": "光与暗的仪式", "num": 5, "archetypes": [{"name": "烙印", "num": 2}, {"name": "黑魔导", "num": 1}]}
     ...
   ],
-  "deck_num": 30 // 可选项，一般是根据上面的 decks 直接计算，但是有时候环境可能没有统计，便需要一个参赛人数的裸数据
+  "deck_comment": "总环境卡组分布下方的说明文字。", // 总环境饼图下方的说明性文字，可选项，可含 HTML
+  "deck_num": 30, // 可选项，一般是根据上面的 decks 直接计算，但是有时候环境可能没有统计，便需要一个参赛人数的裸数据
 }
 ```
 
@@ -54,7 +55,7 @@ npm run serve
 
 1. 比赛类型（`type`）：“城市巡回赛”、“YCS”、“特别大会”、“WCQ 预选赛”、“WCQ”。
 2. 选手构筑按板块放置在 `data/event_deck/ocg/` 或 `data/event_deck/sc/` 文件夹中。
-3. 新增字段 `elimination_decks`，表示淘汰赛卡组列表，格式与 `decks` 相同。
+3. 新增字段 `elimination_decks`，表示淘汰赛卡组列表，格式与 `decks` 相同。与 `deck_comment` 对应地，也有 `elimination_deck_comment`。
 4. 环境数据可能需要自己做一些处理……
 
 ### 添加卡组图片
@@ -91,6 +92,6 @@ npm run serve
 
 这不是必需的。如果网站的确支持中英文切换，那么要做的事有：
 
-- 对于比赛数据：英文标题与英文描述的条目名为原本条目名后加 `_en`，也即 `title_en` 与 `desc_en`。如果没有则默认使用中文名。
+- 对于比赛数据：英文标题与英文描述的条目名为原本条目名后加 `_en`，也即 `title_en`、`desc_en`、`deck_comment_en` 与 `elimination_deck_comment_en`。如果没有则默认使用中文条目。
 - 对于卡组名：如果有新添加的卡组名，需要向 `src/core/i18n.ts` 的 `DECK_NAMES_EN` 里添加相应的中英文对照。
 - 对于禁限卡表：需要添加英文名 `name_en`。格式一般是 `YYYY.MM Forbidden & Limited List (OCG/SC)`。

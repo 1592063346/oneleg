@@ -159,7 +159,7 @@ export function parseRoute(): {
   if (path === "/event") {
     const env = params.get("env");
     const edition: EventEdition = env === "sc" ? "sc" : "ocg";
-    return { site: "event", edition, lang, ...none };
+    return { site: "event", edition, lang, ...none, dateParam };
   }
   if (path === "/builder" || path === "/deck-display") {
     return {

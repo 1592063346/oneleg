@@ -213,6 +213,10 @@ select {
 .match-desc { margin-bottom: 16px; font-size: 14px; color: var(--text-secondary); }
 .match-desc a { color: #2a78d6; text-decoration: none; }
 .match-desc a:hover { color: #1e5fa8; }
+/* 饼图下方的说明文字：字体大小与颜色同比赛描述 */
+.pie-comment { margin-top: 12px; font-size: 14px; color: var(--text-secondary); }
+.pie-comment a { color: #2a78d6; text-decoration: none; }
+.pie-comment a:hover { color: #1e5fa8; }
 
 /* 排名与 others 明细：自左向右滑入并渐显，排名按行错开 */
 @keyframes slide-in-left {

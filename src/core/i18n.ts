@@ -200,8 +200,8 @@ const MESSAGES = {
   // ---- 饼图 ----
   "pieChart.title": msg("比赛结果与环境分布", "Results and Meta Breakdown"),
   "pieChart.elimTitle": msg("{title}淘汰赛"),
-  "pieChart.elimCaption": msg("淘汰赛卡组分布", "Top cut breakdown"),
-  "pieChart.caption": msg("总环境卡组分布", "Overall meta breakdown"),
+  "pieChart.elimCaption": msg("淘汰赛卡组分布", "Top Cut Breakdown"),
+  "pieChart.caption": msg("总环境卡组分布", "Overall Meta Breakdown"),
   "pieChart.empty": msg("本场比赛暂无环境卡组数据。", "No breakdown for this tournament."),
   "pieChart.loading": msg("饼图加载中……", "Loading chart…"),
   "pieChart.aria": msg("{title} 卡组分布饼图", "{title} deck breakdown pie chart"),
@@ -352,6 +352,8 @@ export const DECK_NAMES_EN: Record<string, string> = {
   多种加速同步: "Multiple Accel Synchro",
   多种送入墓地: "Multiple Sends to GY",
   多种陷阱: "Multiple Traps",
+  多种植物族: "Multiple Plants",
+  白鸦: "Winter Raven",
   天杯龙: "Tenpai Dragon",
   奥艺: "Ars Magna",
   妖精传姬: "Fairy Tail",
@@ -384,6 +386,13 @@ export const DECK_NAMES_EN: Record<string, string> = {
   星骑士: "Satellarknight",
   月光: "Lunalight",
   机关傀偶: "Gimmick Puppet",
+  古代机械齿轮: "Ancient Gear",
+  幻变骚灵: "Altergeist",
+  梅尔菲: "Melffy",
+  魔救: "Adamancipator",
+  怒刹帝利: "Kashtira",
+  音符和弦: "DoSolfachord",
+  再世: "Regenesis",
   杀手旋律: "Kewl Tune",
   枪弹: "Rokket",
   植物族: "Plants",
@@ -415,6 +424,7 @@ export const DECK_NAMES_EN: Record<string, string> = {
   神碑: "Runick",
   神艺: "Artmage",
   空牙团: "Fur Hire",
+  冲浪检察官: "Inspector Boarder",
   童话动物: "Melffy",
   纠罪巧: "Enneacraft",
   终刻: "DoomZ",
@@ -423,6 +433,10 @@ export const DECK_NAMES_EN: Record<string, string> = {
   耀圣: "Elfnote",
   肃声: "Voiceless Voice",
   自鸣天琴: "Orcust",
+  幻奏: "Melodious",
+  "朋.克.": "P.U.N.K.",
+  书灵师: "Libromancer",
+  真红眼: "Red-Eyes",
   艮鬼: "Ashtra",
   虫惑魔: "Traptrix",
   蛇眼: "Snake-Eye",
@@ -503,4 +517,16 @@ export function matchTitle(match: Match): string {
 export function matchDesc(match: Match): string {
   if (lang !== "en") return match.desc || "";
   return match.desc_en || match.desc || "";
+}
+
+/** 总环境饼图下方的说明文字（可含 HTML） */
+export function deckComment(match: Match): string {
+  if (lang !== "en") return match.deck_comment || "";
+  return match.deck_comment_en || match.deck_comment || "";
+}
+
+/** 淘汰赛饼图下方的说明文字（可含 HTML） */
+export function eliminationDeckComment(match: Match): string {
+  if (lang !== "en") return match.elimination_deck_comment || "";
+  return match.elimination_deck_comment_en || match.elimination_deck_comment || "";
 }

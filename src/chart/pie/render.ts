@@ -1,7 +1,7 @@
 import type { DeckCount, Match } from "../../core/types.js";
 import { totalDecks } from "../../core/data.js";
 import { escapeHtml } from "../../core/html.js";
-import { deckName, matchTitle, t } from "../../core/i18n.js";
+import { deckComment, deckName, eliminationDeckComment, matchTitle, t } from "../../core/i18n.js";
 import { seriesColor } from "../../core/palette.js";
 import { arcPath, arcRingPath, el, polarToCartesian, svgRoot } from "../svg.js";
 import { hideTooltip, showTooltip } from "../tooltip.js";
@@ -106,6 +106,7 @@ export function renderPie(
         false,
         t("pieChart.elimTitle", { title: matchTitle(match) }),
         t("pieChart.elimCaption"),
+        eliminationDeckComment(match),
         container
       )
     );
@@ -128,7 +129,7 @@ export function renderPie(
   container.appendChild(
     buildPieSection(
       match, shown, others, total, colorMap, loadOthersImage,
-      matchTitle(match), t("pieChart.caption"), container
+      matchTitle(match), t("pieChart.caption"), deckComment(match), container
     )
   );
 
@@ -136,9 +137,10 @@ export function renderPie(
 }
 
 /**
- * 构建单个饼图区块（饼图 SVG + others 明细），图片预加载完成后再渲染。
- * caption 为饼图左上角的标注文字；exportTitle 为导出图片的文件名基底，
- * 导出按钮下线期间用不上，接入时去掉下划线即可（其调用处见下方注释）。
+ * 构建单个饼图区块（饼图 SVG + 说明文字 + others 明细），图片预加载完成后再渲染。
+ * caption 为饼图左上角的标注文字；comment 为饼图下方的说明文字（可含 HTML）。
+ * exportTitle 为导出图片的文件名基底，导出按钮下线期间用不上，
+ * 接入时去掉下划线即可（其调用处见下方注释）。
  * container 为同一场比赛饼图共同的父容器，画完就地对整组收边（见 cropPies）。
  */
 function buildPieSection(
@@ -150,6 +152,7 @@ function buildPieSection(
   loadOthersImage: boolean,
   _exportTitle: string,
   caption: string,
+  comment: string,
   container: HTMLElement
 ): HTMLElement {
   const host = document.createElement("div");
@@ -232,6 +235,14 @@ function buildPieSection(
     host.appendChild(chartCol);
     // 挂上 DOM 才量得到标签尺寸，故收边在此
     cropPies(container);
+
+    // 饼图下方的说明文字：与比赛描述同字号、同颜色，可含 HTML
+    if (comment) {
+      const note = document.createElement("div");
+      note.className = "pie-comment";
+      note.innerHTML = "* " + comment;
+      host.appendChild(note);
+    }
 
     // others 明细
     if (others.length > 0) {

@@ -64,6 +64,14 @@ export interface Match {
   desc?: string;
   /** 英文描述，英文模式下用它（见 matchDesc）；缺失则照显中文 */
   desc_en?: string;
+  /** 总环境饼图下方的说明文字，可含 HTML 标签，可选 */
+  deck_comment?: string;
+  /** 英文版总环境说明，英文模式下用它（见 deckComment）；缺失则照显中文 */
+  deck_comment_en?: string;
+  /** 淘汰赛饼图下方的说明文字，可含 HTML 标签，可选 */
+  elimination_deck_comment?: string;
+  /** 英文版淘汰赛说明，英文模式下用它（见 eliminationDeckComment）；缺失则照显中文 */
+  elimination_deck_comment_en?: string;
 }
 
 /** 一份禁限卡表（data/limits/ 下的单个文件） */
