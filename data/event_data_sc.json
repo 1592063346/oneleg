@@ -380,9 +380,9 @@
             "title_en": "YCSC Shanghai 2026 Day 2",
             "type": "YCS",
             "env": "sc",
-            "1st": {"id": "Tamo", "deck": "亚马逊"},
-            "2nd": {"id": "小歪", "deck": "亚马逊"},
-            "3_4th": [{"id": "懐中道標", "deck": "耀圣"}, {"id": "关注红野Akaya", "deck": "光与暗的仪式"}],
+            "1st": {"id": "Tamo", "deck": "亚马逊", "deck_file": true},
+            "2nd": {"id": "小歪", "deck": "亚马逊", "deck_file": true},
+            "3_4th": [{"id": "懐中道標", "deck": "耀圣", "deck_file": true}, {"id": "关注红野Akaya", "deck": "光与暗的仪式", "deck_file": true}],
             "decks": [
                 {"name": "耀圣", "num": 57},
                 {"name": "盈彩月夜", "num": 41},
@@ -485,7 +485,7 @@
                 {"name": "同步士", "num": 1},
                 {"name": "盈彩月夜", "num": 1}
             ],
-            "elimination_deck_comment": "官方的淘汰赛环境统计中出现了在总环境卡组分布中未出现的主题“机械族”，这里将其归为了“水晶机巧”。事实上，它更有可能是“列车”。",
+            "elimination_deck_comment": "官方的淘汰赛环境统计中出现了在总环境卡组分布中未出现的主题“机械族”，这里将其归为了在总环境卡组分布中出现过的主题“水晶机巧”。事实上，它更有可能是“列车”。",
             "elimination_deck_comment_en": "In the official Top Cut Breakdown, a theme called “Machine” (Machine type) appeared that did not show up in Overall Meta Breakdown. Here it was classified as “Crystron”. In fact, it is more likely “Train”."
         }
     ]
