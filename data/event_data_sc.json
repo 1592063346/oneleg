@@ -485,8 +485,8 @@
                 {"name": "同步士", "num": 1},
                 {"name": "盈彩月夜", "num": 1}
             ],
-            "elimination_deck_comment": "官方的淘汰赛环境统计中出现了在总环境卡组分布中未出现的主题“机械族”，这里将其归为了在总环境卡组分布中出现过的主题“水晶机巧”。事实上，它更有可能是“列车”。",
-            "elimination_deck_comment_en": "In the official Top Cut Breakdown, a theme called “Machine” (Machine type) appeared that did not show up in Overall Meta Breakdown. Here it was classified as “Crystron”. In fact, it is more likely “Train”."
+            "elimination_deck_comment": "官方的淘汰赛环境统计中出现了在总环境卡组分布中未出现的主题“机械族”，为保证一致性，这里将其归为了在总环境卡组分布中出现过的主题“水晶机巧”。事实上，它更有可能是“列车”。",
+            "elimination_deck_comment_en": "In the official Top Cut Breakdown, the theme “Machine” (Machine type) appeared that did not show up in Overall Meta Breakdown. Here it was classified as “Crystron” for consistency. However, it is more likely “Train”."
         }
     ]
 }
