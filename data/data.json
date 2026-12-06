@@ -777,6 +777,31 @@
             "decks": [
             ],
             "deck_num": 19
+        },
+        {
+            "date": "2026/12/06",
+            "title": "2026/12/06 万籁阁积分赛",
+            "title_en": "2026/12/06 ONELEG Ranking Tournament",
+            "type": "积分赛",
+            "1st": {"id": "油饼", "deck": "黯蜜", "deck_file": true},
+            "2nd": {"id": "五氟化锑", "deck": "亚马逊", "deck_file": true},
+            "3_4th": [{"id": "安全为本", "deck": "亚马逊", "deck_file": true}, {"id": "Imagine076", "deck": "闪刀姬", "deck_file": true}],
+            "decks": [
+                {"name": "百臂无形", "num": 1},
+                {"name": "亚马逊", "num": 2},
+                {"name": "同步士", "num": 2},
+                {"name": "耀圣", "num": 2},
+                {"name": "六花", "num": 1},
+                {"name": "自鸣天琴", "num": 1},
+                {"name": "黯蜜", "num": 4},
+                {"name": "盈彩月夜", "num": 1},
+                {"name": "青眼", "num": 1},
+                {"name": "闪刀姬", "num": 1},
+                {"name": "魔女工艺", "num": 1},
+                {"name": "杀手旋律", "num": 1},
+                {"name": "小丑戏帮", "num": 1},
+                {"name": "时间黑魔术师", "num": 1}
+            ]
         }
     ]
 }

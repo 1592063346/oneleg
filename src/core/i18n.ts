@@ -360,6 +360,7 @@ export const DECK_NAMES_EN: Record<string, string> = {
   宝石骑士: "Gem-Knight",
   对击斗魂: "Vanquish Soul",
   小丑戏帮: "Clown Crew",
+  百臂无形: "Hecahands",
   尤贝尔: "Yubel",
   巳剑: "Mitsurugi",
   帝王: "Monarch",
