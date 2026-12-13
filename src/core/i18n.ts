@@ -355,6 +355,7 @@ export const DECK_NAMES_EN: Record<string, string> = {
   多种陷阱: "Multiple Traps",
   多种植物族: "Multiple Plants",
   多种恐龙族: "Multiple Dinosaurs",
+  海晶少女: "Marincess",
   "X-军刀": "X-Saber",
   白鸦: "Winter Raven",
   天杯龙: "Tenpai Dragon",
