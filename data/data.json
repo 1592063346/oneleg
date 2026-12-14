@@ -810,7 +810,7 @@
             "type": "积分赛",
             "1st": {"id": "YL.dzd@iOs", "deck": "亚特兰蒂斯", "deck_file": true},
             "2nd": {"id": "Arbiter", "deck": "亚马逊", "deck_file": true},
-            "3_4th": [{"id": "Cosmos", "deck": "太阳神"}, {"id": "vitamind", "deck": "耀圣", "deck_file": true}],
+            "3_4th": [{"id": "Cosmos", "deck": "太阳神", "deck_file": true}, {"id": "vitamind", "deck": "耀圣", "deck_file": true}],
             "decks": [
                 {"name": "耀圣", "num": 3},
                 {"name": "亚马逊", "num": 2},
