@@ -212,6 +212,31 @@
                 {"name": "闪刀姬", "num": 1},
                 {"name": "塞尼特", "num": 1}
             ]
+        },
+        {
+            "date": "2026/12/12",
+            "title": "2026 第一赛季 积分赛特别大会 OCG",
+            "title_en": "Special Event for 2026 Ranking Season 1 OCG",
+            "type": "特别大会",
+            "desc": "比赛为邀请赛，仅 2026 第一赛季积分榜 OCG 榜单排名前 32 的选手可报名参赛。",
+            "desc_en": "Only players who ranked Top 32 in the OCG standings of 2026 Ranking Season 1 are eligible to participate.",
+            "1st": {"id": "MACO", "deck": "星宿", "deck_file": true},
+            "decks": [
+                {"name": "耀圣", "num": 7},
+                {"name": "星宿", "num": 3},
+                {"name": "光与暗的仪式", "num": 3},
+                {"name": "亚马逊", "num": 3},
+                {"name": "三幻魔", "num": 3},
+                {"name": "盈彩月夜", "num": 2},
+                {"name": "召唤兽", "num": 1},
+                {"name": "海皇", "num": 1},
+                {"name": "雷盟", "num": 1},
+                {"name": "闪刀姬", "num": 1},
+                {"name": "黯蜜", "num": 1},
+                {"name": "磁石战士", "num": 1},
+                {"name": "狱神", "num": 1},
+                {"name": "自鸣天琴", "num": 1}
+            ]
         }
     ]
 }

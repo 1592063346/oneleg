@@ -592,6 +592,32 @@
                 {"name": "时间黑魔术师", "num": 1},
                 {"name": "磁石战士", "num": 1}
             ]
+        },
+        {
+            "date": "2026/12/12",
+            "title": "2026 第一赛季 积分赛特别大会 简体中文",
+            "title_en": "Special Event for 2026 Ranking Season 1 Simplified Chinese",
+            "type": "特别大会",
+            "desc": "比赛为邀请赛，仅 2026 第一赛季积分榜简体中文榜单排名前 32 的选手可报名参赛。",
+            "desc_en": "Only players who ranked Top 32 in the Simplified Chinese standings of 2026 Ranking Season 1 are eligible to participate.",
+            "env": "sc",
+            "1st": {"id": "酒杯宽", "deck": "亚马逊", "deck_file": true},
+            "decks": [
+                {"name": "耀圣", "num": 7},
+                {"name": "魔女工艺", "num": 3},
+                {"name": "亚马逊", "num": 2},
+                {"name": "黯蜜", "num": 2},
+                {"name": "狱神", "num": 2},
+                {"name": "光与暗的仪式", "num": 2},
+                {"name": "妖精传姬", "num": 2},
+                {"name": "恶魔", "num": 1},
+                {"name": "黑魔导", "num": 1},
+                {"name": "青眼", "num": 1},
+                {"name": "闪刀姬", "num": 1},
+                {"name": "水晶机巧", "num": 1},
+                {"name": "星宿", "num": 1},
+                {"name": "自鸣天琴", "num": 1}
+            ]
         }
     ]
 }
