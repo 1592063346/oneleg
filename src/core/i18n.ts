@@ -432,6 +432,7 @@ export const DECK_NAMES_EN: Record<string, string> = {
   冲浪检察官: "Inspector Boarder",
   童话动物: "Melffy",
   纠罪巧: "Enneacraft",
+  鬼计: "Ghostrick",
   终刻: "DoomZ",
   绚岚: "Radiant Typhoon",
   罪宝: "Sinful Spoils",
