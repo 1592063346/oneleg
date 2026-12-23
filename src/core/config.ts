@@ -9,6 +9,12 @@ export type View = "pie" | "trend";
 /** 站点标识。内置站点固定，扩展模块各自登记一个，故不写成联合类型 */
 export type Site = string;
 
+/**
+ * Waline 评论服务端地址，形如 "https://waline.example.com"。
+ * 留空则不显示评论区；部署 Waline 服务端后填入即可。
+ */
+export const WALINE_SERVER_URL = "https://waline.onelegocg.top";
+
 /** 站点配置：主站与国内赛事数据站（分站）的差异集中在此 */
 export interface SiteConfig {
   site: Site;

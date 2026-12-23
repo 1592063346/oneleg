@@ -214,6 +214,9 @@ const MESSAGES = {
     "Detail of others ({count} themes / {sum} decks)"
   ),
 
+  // ---- 评论区 ----
+  "comments.title": msg("评论", "Comments"),
+
   // ---- 折线图 ----
   "line.empty": msg(
     "请选择至少一个卡组以查看上位数量统计",

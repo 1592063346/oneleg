@@ -9,6 +9,7 @@ import { loadDeckFile, createDeckModal, dropAbsentCards } from "../domain/deck.j
 import { cacheCardInfos } from "../domain/cards.js";
 import { syncUrl } from "../core/router.js";
 import { matchTypeColor } from "./shared.js";
+import { buildComments } from "./comments.js";
 
 /**
  * 当前展开的比赛下拉列表（同一时刻至多一个）。
@@ -133,6 +134,9 @@ export function buildPieView(state: State, actions: AppActions): HTMLElement {
   const pieContainer = renderPie(match, state.colorMap, rankings);
 
   wrap.appendChild(pieContainer);
+
+  const comments = buildComments(state, match);
+  if (comments) wrap.appendChild(comments);
   return wrap;
 }
 

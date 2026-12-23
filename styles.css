@@ -260,6 +260,86 @@ select {
   padding: 3px 0; border-bottom: 1px dashed var(--border); }
 .others-num { color: var(--text-secondary); font-variant-numeric: tabular-nums; }
 
+/* 评论区（Waline） */
+.comments { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--border); }
+.comments-title { margin: 0 0 12px; font-size: 17px; font-weight: 700; }
+.comments [data-waline] {
+  --waline-font-size: 14px;
+  --waline-theme-color: #2a78d6;
+  --waline-active-color: #1e5fa8;
+  --waline-color: var(--text-primary);
+  --waline-bg-color: var(--surface-1);
+  --waline-bg-color-light: var(--page);
+  --waline-bg-color-hover: var(--hover-bg);
+  --waline-border-color: var(--border);
+  --waline-disable-bg-color: var(--page);
+  --waline-disable-color: var(--muted);
+  --waline-warning-color: #b45309;
+  --waline-warning-bg-color: rgba(234, 179, 8, 0.14);
+  --waline-bq-color: var(--grid);
+  --waline-avatar-size: 2.5rem;
+  --waline-badge-color: #2a78d6;
+  --waline-info-bg-color: var(--page);
+  --waline-info-color: var(--muted);
+  --waline-info-font-size: 0.75em;
+  --waline-light-grey: var(--muted);
+  --waline-dark-grey: var(--text-secondary);
+  --waline-box-shadow: none;
+}
+.comments [data-waline] { display: flex; flex-direction: column; }
+.comments [data-waline] > .wl-meta-head { order: 1; }
+.comments [data-waline] > .wl-cards { order: 2; }
+.comments [data-waline] > .wl-empty,
+.comments [data-waline] > .wl-loading,
+.comments [data-waline] > .wl-operation { order: 3; }
+.comments [data-waline] > .wl-comment { order: 4; margin-top: 0.75em; }
+.comments [data-waline] > .wl-meta-foot,
+.comments [data-waline] > .wl-power { order: 5; }
+.comments [data-waline] input,
+.comments [data-waline] textarea,
+.comments [data-waline] button { font-family: inherit; }
+.comments [data-waline] .wl-panel {
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.comments [data-waline] .wl-header {
+  padding: 2px 10px;
+  border-bottom: 1px solid var(--border);
+  border-radius: 14px 14px 0 0;
+}
+.comments [data-waline] .wl-header label { color: var(--text-secondary); font-size: 13px; }
+.comments [data-waline] .wl-header input,
+.comments [data-waline] .wl-editor {
+  font-size: 14px; color: var(--text-primary);
+}
+.comments [data-waline] .wl-editor { min-height: 6.5em; line-height: 1.6; }
+.comments [data-waline] .wl-editor::placeholder,
+.comments [data-waline] .wl-input::placeholder { color: var(--muted); }
+.comments [data-waline] .wl-editor:focus,
+.comments [data-waline] .wl-input:focus { background: var(--page); }
+.comments [data-waline] .wl-btn { padding: 5px 14px; border-radius: 8px; font-size: 13px; }
+.comments [data-waline] .wl-cards > .wl-card-item { padding: 0.75em 0; }
+.comments [data-waline] .wl-card { border-bottom: 1px dashed var(--border); }
+.comments [data-waline] .wl-card .wl-head { line-height: 1; }
+.comments [data-waline] .wl-card .wl-meta { margin-top: -5px; }
+.comments [data-waline] .wl-card .wl-meta > span:first-child { padding-inline-start: 0; }
+.comments [data-waline] .wl-card .wl-nick { font-size: 14px; }
+.comments [data-waline] .wl-card span.wl-nick { color: var(--text-secondary); }
+.comments [data-waline] .wl-card .wl-time { font-size: 12px; color: var(--muted); }
+.comments [data-waline] .wl-card .wl-content {
+  padding-top: 0; font-size: 14px; line-height: 1.7; color: var(--text-primary);
+}
+.comments [data-waline] .wl-card .wl-content > :first-child { margin-top: 0; }
+.comments [data-waline] .wl-card .wl-content > :last-child { margin-bottom: 0; }
+.comments [data-waline] .wl-card .wl-content p { color: var(--text-primary); }
+.comments [data-waline] .wl-meta-head { padding: 0.375em 0; }
+.comments [data-waline] .wl-count { font-size: 15px; }
+/* Waline 在计数为 0 时不渲染数字节点（v-if 视 0 为假），此处补出 0 */
+.comments [data-waline] .wl-count:not(:has(.wl-num))::before { content: "0"; }
+.comments [data-waline] .wl-sort { display: none; }
+.comments [data-waline] .wl-empty { color: var(--muted); }
+
 /* 趋势：搜索添加 */
 .deck-input { font: inherit; padding: 8px 12px; min-width: 240px;
   border-radius: 8px; border: 1px solid var(--border);

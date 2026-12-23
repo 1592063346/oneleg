@@ -24,6 +24,7 @@ import { buildTrendView } from "./views/trend.js";
 import { buildBuilderView, buildDeckDisplayView } from "./views/builder.js";
 import { buildLimitsView } from "./views/limits.js";
 import { buildFaqView } from "./views/faq.js";
+import { destroyComments } from "./views/comments.js";
 
 const app = document.getElementById("app")!;
 let currentState: State | null = null;
@@ -170,6 +171,7 @@ function refresh(state: State): void {
 function renderBody(state: State): void {
   const body = document.getElementById("view-body");
   if (!body) return;
+  destroyComments();
   body.innerHTML = "";
 
   // 扩展模块自带视图
