@@ -304,25 +304,42 @@ select {
   border-radius: 14px;
 }
 .comments [data-waline] .wl-header {
-  padding: 2px 10px;
+  padding: 2px 16px;
   border-bottom: 1px solid var(--border);
   border-radius: 14px 14px 0 0;
 }
-.comments [data-waline] .wl-header label { color: var(--text-secondary); font-size: 13px; }
+.comments [data-waline] .wl-header label {
+  min-width: 0; padding: 0.75em 8px 0.75em 0; text-align: left;
+  color: var(--text-secondary); font-size: 13px;
+}
 .comments [data-waline] .wl-header input,
 .comments [data-waline] .wl-editor {
   font-size: 14px; color: var(--text-primary);
 }
-.comments [data-waline] .wl-editor { min-height: 6.5em; line-height: 1.6; }
+.comments [data-waline] .wl-editor {
+  width: calc(100% - 32px); margin: 0.75em 16px; padding: 0;
+  min-height: 6.5em; line-height: 1.6;
+}
+.comments [data-waline] .wl-footer { margin: 0.5em 16px; }
 .comments [data-waline] .wl-editor::placeholder,
 .comments [data-waline] .wl-input::placeholder { color: var(--muted); }
 .comments [data-waline] .wl-editor:focus,
-.comments [data-waline] .wl-input:focus { background: var(--page); }
+.comments [data-waline] .wl-input:focus { background: transparent; }
 .comments [data-waline] .wl-btn { padding: 5px 14px; border-radius: 8px; font-size: 13px; }
 .comments [data-waline] .wl-cards > .wl-card-item { padding: 0.75em 0; }
 .comments [data-waline] .wl-card { border-bottom: 1px dashed var(--border); }
-.comments [data-waline] .wl-card .wl-head { line-height: 1; }
-.comments [data-waline] .wl-card .wl-meta { margin-top: -5px; }
+/* 关闭点赞：隐藏点赞按钮及其计数 */
+.comments [data-waline] .wl-like { display: none; }
+/* 回复按钮以文字呈现，颜色同时间 */
+.comments [data-waline] .wl-reply svg { display: none; }
+.comments [data-waline] .wl-reply { color: var(--muted); }
+.comments [data-waline] .wl-reply:hover { color: var(--waline-theme-color); }
+.comments [data-waline] .wl-reply::after { content: "回复"; font-size: 12px; }
+.comments [data-waline] .wl-reply.active::after { content: "取消回复"; }
+html[lang="en"] .comments [data-waline] .wl-reply::after { content: "Reply"; }
+html[lang="en"] .comments [data-waline] .wl-reply.active::after { content: "Cancel Reply"; }
+.comments [data-waline] .wl-card .wl-head { line-height: 1.5; }
+/* .comments [data-waline] .wl-card .wl-meta { margin-top: -5px; } */
 .comments [data-waline] .wl-card .wl-meta > span:first-child { padding-inline-start: 0; }
 .comments [data-waline] .wl-card .wl-nick { font-size: 14px; }
 .comments [data-waline] .wl-card span.wl-nick { color: var(--text-secondary); }
@@ -334,7 +351,7 @@ select {
 .comments [data-waline] .wl-card .wl-content > :last-child { margin-bottom: 0; }
 .comments [data-waline] .wl-card .wl-content p { color: var(--text-primary); }
 .comments [data-waline] .wl-meta-head { padding: 0.375em 0; }
-.comments [data-waline] .wl-count { font-size: 15px; }
+.comments [data-waline] .wl-count { font-size: 15px; color: var(--text-secondary); }
 /* Waline 在计数为 0 时不渲染数字节点（v-if 视 0 为假），此处补出 0 */
 .comments [data-waline] .wl-count:not(:has(.wl-num))::before { content: "0"; }
 .comments [data-waline] .wl-sort { display: none; }
